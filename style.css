@@ -1,0 +1,125 @@
+body {
+    font-family: Roboto, sans-serif;
+    overflow: hidden;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-content: flex-start;
+    padding: 0%;
+    margin: 0%;
+}
+
+.footer {
+    display: flex;
+    margin-top: auto;
+    background-color: #1f2937;
+    align-self: stretch;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    align-self: stretch;
+    background-color: #1f2937;
+    margin-bottom: auto;
+    padding: 0;
+    flex-wrap: nowrap;
+    flex: 1;
+    
+}
+
+.header-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-content: space-around;
+    
+    margin-left: 0;
+    gap: 640px;
+    flex-shrink: 0;
+    margin: 0px;
+    flex-wrap: nowrap;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0%;
+    margin: 0%;
+}
+
+li {
+    display: inline-block;
+    padding: 0%;
+    margin: 17px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.header-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-content: space-around;
+    gap: 100px;
+}
+
+.header-title {
+    font-size: 48px;
+    font-weight: 900;
+    display: flex;
+    padding-left: 0px;
+    margin-left: 0px;
+
+}
+
+.header-links, .header-text {
+    font-size: 18px;
+}
+
+.logo {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+.header-text-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 40px 60px 580px;
+    margin: 0px 0px 0px 0px;
+    gap: 13px;
+}
+
+.header-image {
+    display: flex;
+    padding: 70px 70px 70px 70px;
+    justify-content: center;
+    border: black;
+    border-style: dashed;
+    margin: 90px 590px 150px 0px;
+    align-items: center;
+    align-content: center;
+    height: 200px;
+    width: 900px;
+    box-sizing: border-box;
+    background-color: grey;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+    font-size: medium;
+    padding: 5px 15px 5px 15px;
+}
