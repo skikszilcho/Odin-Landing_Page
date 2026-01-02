@@ -1,12 +1,10 @@
 body {
     font-family: Roboto, sans-serif;
-    overflow: hidden;
     display:flex;
     flex-direction: column;
     min-height: 100vh;
     width: 100%;
     justify-content: center;
-    align-content: flex-start;
     padding: 0%;
     margin: 0%;
 }
@@ -19,6 +17,7 @@ body {
     justify-content: center;
     align-items: center;
     height: 50px;
+    width: 100%;
 }
 
 .header {
@@ -30,23 +29,18 @@ body {
     align-self: stretch;
     background-color: #1f2937;
     margin-bottom: auto;
-    padding: 0;
-    flex-wrap: nowrap;
-    flex: 1;
-    
+    margin-right: auto;
+    padding-bottom: 150px;
+    width: 100%;
+    gap: 120px;
 }
 
 .header-top {
     display: flex;
     flex-direction: row;
-    justify-content: flex-start;
-    align-content: space-around;
-    
-    margin-left: 0;
-    gap: 640px;
-    flex-shrink: 0;
-    margin: 0px;
-    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-content: center;
+    gap: 500px;
 }
 
 ul {
@@ -66,60 +60,212 @@ a {
     color: white;
 }
 
-.header-bottom {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    align-content: space-around;
-    gap: 100px;
-}
-
 .header-title {
     font-size: 48px;
     font-weight: 900;
     display: flex;
-    padding-left: 0px;
-    margin-left: 0px;
+}
 
+.header-links {
+    display: flex;
+    flex-shrink: 0;
 }
 
 .header-links, .header-text {
     font-size: 18px;
 }
 
-.logo {
-    font-size: 24px;
-    margin-top: 15px;
+.header-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center;
+    gap: 20px;
+    min-width: 1150px;
+    padding: 0;
+    margin: 0 auto 0 auto;
+    
+
 }
 
 .header-text-left {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
-    padding: 0px 40px 60px 580px;
-    margin: 0px 0px 0px 0px;
-    gap: 13px;
+    
+    max-width: 450px;
+    gap: 8px;
+    flex-shrink: 1;
 }
 
 .header-image {
     display: flex;
-    padding: 70px 70px 70px 70px;
-    justify-content: center;
-    border: black;
-    border-style: dashed;
-    margin: 90px 590px 150px 0px;
-    align-items: center;
-    align-content: center;
-    height: 200px;
-    width: 900px;
-    box-sizing: border-box;
     background-color: grey;
+    min-width: 620px;
+    justify-content: center;
+    align-items: center;
+    min-height: 215px;
+    margin-right: 25px;
 }
+
+
+.logo {
+    font-size: 24px;
+    margin-top: 15px;
+    display: flex;
+    flex-shrink: 0;
+}
+
+
 
 button {
     background-color: #3882f6;
     color: white;
     font-size: medium;
     padding: 5px 15px 5px 15px;
+    border-radius: 7px;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-random {
+    
+    font-size: 36px;
+    font-weight: 900;
+    text-align: center;
+    margin: 60px;
+}
+
+.content {
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: space-between;
+    align-items: center;
+    gap: 47px;
+    flex-wrap: wrap;
+}
+
+.card {
+    
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cardbox {
+    border-style: solid;
+    border-color: #3882f6;
+    border-width: 5px;
+    border-radius: 7px;
+    margin: 0;
+    padding: 0;
+    width: 147px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.cardtext {
+    text-align: center;
+    max-width: 147px;
+}
+
+.quote {
+    
+    background-color: #e5e7eb;
+    font-size: 36px;
+    margin: 120px 0 120px 0;
+    padding: 140px 0 140px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    width: 100%;
+    
+}
+
+.subqoute {
+    
+    display: flex;
+    flex-direction: column;
+    max-width: 830px;
+}
+
+.quote-text {
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-weight: 300;
+    font-style: italic;
+    
+    
+}
+
+.quote-author {
+    
+    font-weight: 900;
+    text-align: right;
+}
+
+.signup {
+    
+    margin: 10px 60px 100px 60px;
+    display: flex;
+    justify-content: center;
+    align-content: space-around;
+    
+}
+
+.subsignup {
+    
+    display: flex;
+    flex-direction: row;
+    background-color: #3882f6;
+    justify-content: center;
+    align-content: space-around;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    min-width: 1200px;
+    border-radius: 10px;
+    gap: 170px;
+}
+
+.signup-left {
+    
+    display: flex;
+    flex-direction: column;
+    padding: 50px 60px 50px 0px;
+    flex-shrink: 0;
+    
+}
+
+.signup-title {
+    
+    font-size: 24px;
+}
+
+.signup-text {
+    
+    font-size: 18px;
+}
+
+.signup-right {
+    
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    flex-shrink: 0;
+}
+
+.button-2 {
+    border-color: white;
 }
